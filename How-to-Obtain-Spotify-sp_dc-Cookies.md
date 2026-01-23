@@ -1,5 +1,3 @@
-## How to Obtain Spotify `sp_dc` Cookies
-
 1. Create a Spotify account using [https://temp-mail.io/](https://temp-mail.io)
    It is strongly **not recommended** to use your main account to avoid unwanted issues such as bans.
 2. After creating the dummy account, log in.
