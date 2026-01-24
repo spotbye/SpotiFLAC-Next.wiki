@@ -11,4 +11,4 @@
 | Kinoplus | https://tidal.kinoplus.online |
 | Binimum | https://tidal-api.binimum.org |
 
-https://github.com/SamidyFR/monochrome/blob/main/INSTANCES.md
+[Source](https://github.com/SamidyFR/monochrome/blob/main/INSTANCES.md)
