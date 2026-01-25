@@ -20,3 +20,14 @@
 | REPLAYGAIN | ✗ | ✗ | ✓ | ✓ | ✗ |
 | EXPLICIT | ✓ | ✓ | ✓ | ✓ | ✓ |
 | COVER ART | ✓ | ✓ | ✓ | ✓ | ✓ |
+
+## Metadata Completeness
+
+| Platform | Supported Tags | Completeness |
+|---------|----------------|--------------|
+| Spotify Web | 16 / 21 | 76.19% |
+| Spotify API | 13 / 21 | 61.90% |
+| Deezer API | 15 / 21 | 71.43% |
+| Tidal API | 17 / 21 | 80.95% |
+| Qobuz API | 19 / 21 | 90.48% |
+
