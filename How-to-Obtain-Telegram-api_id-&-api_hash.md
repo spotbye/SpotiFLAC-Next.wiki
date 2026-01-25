@@ -3,7 +3,7 @@
 
 
 > [!TIP]
-> If you have difficulty obtaining a new phone number for registration, you may use a virtual number provider such as [**5sim**](https://5sim.net), This service provides temporary phone numbers for SMS verification on various platforms, including Telegram.
+> If you have difficulty obtaining a new phone number for registration, you may use a virtual number provider such as [**5sim**](https://5sim.net), this service provides temporary phone numbers for SMS verification on various platforms, including Telegram.
 
 1. Sign up for Telegram using the **official Telegram application**.
 
