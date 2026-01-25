@@ -2,7 +2,7 @@
 > Avoid using your main account to reduce the risk of unwanted issues, such as being banned.
 
 1. Sign up for Telegram using an official application.
-2. Log in to your Telegram core: https://my.telegram.org/
+2. Log in to your Telegram core: https://my.telegram.org
 
 ![Image](https://github.com/user-attachments/assets/0959217d-9b0e-4067-b33e-719e93b6ec5c)
 
