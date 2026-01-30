@@ -53,5 +53,3 @@ Track: **Golden** by HUNTR/X (ISRC: QZ8BZ2513510)
 | **LYRICS** | Available | Available | Available | Available | Available |
 | **BPM** | - | - | - | 123 | - |
 | **COVER ART** | ✓ | ✓ | ✓ | ✓ | ✓ |
-| **ENCODED BY** | github.com/spotiverse/SpotiFLAC-Next | github.com/spotiverse/SpotiFLAC-Next | github.com/spotiverse/SpotiFLAC-Next | github.com/spotiverse/SpotiFLAC-Next | github.com/spotiverse/SpotiFLAC-Next |
-| **COMMENT** | ko-fi.com/afkarxyz | ko-fi.com/afkarxyz | ko-fi.com/afkarxyz | ko-fi.com/afkarxyz | ko-fi.com/afkarxyz |
