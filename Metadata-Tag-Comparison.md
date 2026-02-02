@@ -13,9 +13,9 @@
 | DISCNUMBER | ✓ | ✓ | ✓ | ✓ | ✓ |
 | DISCTOTAL | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ISRC | ✗ | ✓ | ✓ | ✓ | ✓ |
-| COPYRIGHT | ✓ | ✗ | ✗ | ✓ | ✓ |
-| LABEL | ✓ | ✗ | ✗ | ✗ | ✓ |
-| GENRE | ✗ | ✗ | ✗ | ✗ | ✓ |
+| COPYRIGHT | ✓ | ✓ | ✗ | ✓ | ✓ |
+| LABEL | ✓ | ✓ | ✗ | ✗ | ✓ |
+| GENRE | ✗ | ✓ | ✗ | ✗ | ✓ |
 | LYRICS | ✓ | ✓ | ✓ | ✓ | ✓ |
 | BPM | ✗ | ✗ | ✗ | ✓ | ✗ |
 | COVER ART | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -25,7 +25,7 @@
 | Platform | Supported Tags | Completeness |
 |---------|----------------|--------------|
 | Spotify Web | 15 / 19 | 78.95% |
-| Spotify API | 14 / 19 | 73.68% |
+| Spotify API | 17 / 19 | 89.47% |
 | Deezer API | 14 / 19 | 73.68% |
 | Tidal API | 16 / 19 | 84.21% |
 | Qobuz API | 17 / 19 | 89.47% |
@@ -47,9 +47,9 @@ Track: **Golden** by HUNTR/X (ISRC: QZ8BZ2513510)
 | **DISCNUMBER** | 1 | 1 | 1 | 1 | 1 |
 | **DISCTOTAL** | 1 | 1 | 1 | 1 | 1 |
 | **ISRC** | - | QZ8BZ2513510 | QZ8BZ2513510 | QZ8BZ2513510 | QZ8BZ2513510 |
-| **COPYRIGHT** | © 2025 Visva Records / Republic Records, a division of UMG Recordings, Inc. NETFLIX and related artwork (c) 2025 Netflix. Used with permission | - | - | ℗ 2025 Netflix Music LLC, under exclusive license to Visva Records / Republic Records, a division of UMG Recordings, Inc. | ℗ 2025 Netflix Music LLC, under exclusive license to Visva Records / Republic Records, a division of UMG Recordings, Inc. |
-| **LABEL** | K-Pop Demon Hunters | - | - | - | K-Pop Demon Hunters |
-| **GENRE** | - | - | - | - | K-pop |
+| **COPYRIGHT** | © 2025 Visva Records / Republic Records, a division of UMG Recordings, Inc. NETFLIX and related artwork (c) 2025 Netflix. Used with permission | © 2025 Visva Records / Republic Records, a division of UMG Recordings, Inc. NETFLIX and related artwork (c) 2025 Netflix. Used with permission | - | ℗ 2025 Netflix Music LLC, under exclusive license to Visva Records / Republic Records, a division of UMG Recordings, Inc. | ℗ 2025 Netflix Music LLC, under exclusive license to Visva Records / Republic Records, a division of UMG Recordings, Inc. |
+| **LABEL** | K-Pop Demon Hunters | K-Pop Demon Hunters | - | - | K-Pop Demon Hunters |
+| **GENRE** | - | K-pop | - | - | K-pop |
 | **LYRICS** | Available | Available | Available | Available | Available |
 | **BPM** | - | - | - | 123 | - |
 | **COVER ART** | ✓ | ✓ | ✓ | ✓ | ✓ |
