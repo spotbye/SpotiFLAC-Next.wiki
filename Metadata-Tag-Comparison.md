@@ -24,11 +24,11 @@
 
 | Platform | Supported Tags | Completeness |
 |---------|----------------|--------------|
-| Spotify Web | 15 / 19 | 78.95% |
-| Spotify API | 17 / 19 | 89.47% |
-| Deezer API | 14 / 19 | 73.68% |
-| Tidal API | 16 / 19 | 84.21% |
-| Qobuz API | 17 / 19 | 89.47% |
+| Spotify Web | 14 / 17 | 82.35% |
+| Spotify API | 16 / 17 | 94.12% |
+| Deezer API | 12 / 17 | 70.59% |
+| Tidal API | 14 / 17 | 82.35% |
+| Qobuz API | 16 / 17 | 94.12% |
 
 ## Example Values
 
