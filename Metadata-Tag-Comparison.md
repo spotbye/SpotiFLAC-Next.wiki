@@ -50,6 +50,6 @@ Track: **Golden** by HUNTR/X (ISRC: QZ8BZ2513510)
 | **COPYRIGHT** | © 2025 Visva Records / Republic Records, a division of UMG Recordings, Inc. NETFLIX and related artwork (c) 2025 Netflix. Used with permission | © 2025 Visva Records / Republic Records, a division of UMG Recordings, Inc. NETFLIX and related artwork (c) 2025 Netflix. Used with permission | - | ℗ 2025 Netflix Music LLC, under exclusive license to Visva Records / Republic Records, a division of UMG Recordings, Inc. | ℗ 2025 Netflix Music LLC, under exclusive license to Visva Records / Republic Records, a division of UMG Recordings, Inc. |
 | **LABEL** | K-Pop Demon Hunters | K-Pop Demon Hunters | - | - | K-Pop Demon Hunters |
 | **GENRE** | - | K-pop | - | - | K-pop |
-| **LYRICS** | Available | Available | Available | Available | Available |
+| **LYRICS** | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **BPM** | - | - | - | 123 | - |
 | **COVER ART** | ✓ | ✓ | ✓ | ✓ | ✓ |
