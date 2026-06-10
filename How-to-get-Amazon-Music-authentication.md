@@ -6,5 +6,5 @@
 3. Once you're successful, you'll be redirected to a Page Not Found screen. This is normal.
 4. Copy the callback URL.
 
-![Image](https://github.com/user-attachments/assets/08308958-0623-4232-88ad-1b111a5753c8)
+https://github.com/user-attachments/assets/a8bc8fe5-135b-4070-86d5-94b22dd5eb32
 
